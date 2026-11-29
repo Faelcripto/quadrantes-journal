@@ -27,4 +27,4 @@
 
 /* Keep the entry motto on one line, sized to its own column. */
 .auth-story{container-type:inline-size}
-.auth-story h1{max-width:none;font-size:clamp(.875rem,5.7cqi,1.625rem);white-space:nowrap;text-wrap:nowrap;line-height:1.25}
+.auth-story h1{max-width:none;font-family:inherit;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:clamp(.68rem,4.5cqi,1.2rem);white-space:nowrap;text-wrap:nowrap;line-height:1.25}
