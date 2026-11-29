@@ -28,3 +28,17 @@
 /* Keep the entry motto on one line, sized to its own column. */
 .auth-story{container-type:inline-size}
 .auth-story h1{max-width:none;font-family:inherit;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:clamp(.68rem,4.5cqi,1.2rem);white-space:nowrap;text-wrap:nowrap;line-height:1.25}
+
+/* Entrada: lema no topo, formulário no centro e horizonte de cobre. */
+.auth-page{padding:0;display:block}
+.auth-shell{box-sizing:border-box;width:100%;max-width:none;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(5rem,1fr) auto minmax(5rem,1fr);gap:0;justify-items:center}
+.auth-story{display:contents;container-type:normal}
+.auth-story h1{grid-row:1;align-self:start;margin:clamp(1.3rem,5svh,3rem) 0 0;padding-inline:.5rem;font-size:clamp(.78rem,2.6vw,.98rem);letter-spacing:.075em;text-transform:none;text-align:center;color:#e1f5ff;text-shadow:0 0 4px #89cdff,0 0 13px #368bda;animation:auth-neon 6s ease-in-out infinite}
+.auth-story h1::before{content:"⚡";display:inline-block;margin-right:.35em}
+.auth-story h1::before,.auth-story h1 em{display:inline-block;color:#ffbf83;filter:drop-shadow(0 0 3px #fd9848);animation:auth-discharge 6s ease-out infinite}
+.auth-story h1 em{animation-delay:.15s}
+.auth-panel{grid-row:2;width:min(100%,27rem);min-width:0;box-sizing:border-box;z-index:1;padding:1rem clamp(1.25rem,4vw,2.25rem)}
+.auth-trace{position:absolute;inset:auto 0 0;width:100%;max-width:none;height:clamp(3rem,12svh,7rem);margin:0;pointer-events:none;background:url('/linha-cobre.svg') left center/auto 175% repeat-x;opacity:.78}
+@keyframes auth-neon{0%,65%,100%{text-shadow:0 0 4px #89cdff,0 0 13px #368bda}78%{text-shadow:0 0 2px #89cdff,0 0 6px #368bda}}
+@keyframes auth-discharge{0%,68%,80%,100%{transform:none}72%{transform:translateY(-1px) rotate(-8deg);filter:drop-shadow(0 0 7px #ffaf57)}76%{transform:rotate(5deg)}}
+@media(prefers-reduced-motion:reduce){.auth-story h1,.auth-story h1::before,.auth-story h1 em{animation:none}.auth-trace{display:none}}
