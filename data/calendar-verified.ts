@@ -276,5 +276,149 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/2026-november.htm"
     }
+  },
+  {
+    "id": "de-retail-20261130",
+    "date": "2026-11-30",
+    "at": "2026-11-30T07:00:00Z",
+    "title": "Vendas do varejo alemão — outubro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Destatis",
+      "url": "https://www.destatis.de/EN/Press/Dates/Weekly-Preview-Rebrush/_inhalt.html"
+    }
+  },
+  {
+    "id": "de-tradeprices-20261130",
+    "date": "2026-11-30",
+    "at": "2026-11-30T07:00:00Z",
+    "title": "Preços de importação e exportação da Alemanha — outubro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Destatis",
+      "url": "https://www.destatis.de/EN/Press/Dates/Weekly-Preview-Rebrush/_inhalt.html"
+    }
+  },
+  {
+    "id": "ec-shss-20261130",
+    "date": "2026-11-30",
+    "at": "2026-11-30T09:00:00Z",
+    "title": "Títulos em carteira na zona do euro (SHSS)",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pt.html"
+    }
+  },
+  {
+    "id": "it-confidence-20261130",
+    "date": "2026-11-30",
+    "at": "2026-11-30T09:00:00Z",
+    "title": "Confiança dos consumidores e das empresas na Itália — novembro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Istat",
+      "url": "https://www.istat.it/wp-content/uploads/2026/01/CALENDARIO-COMUNICATI-2026_10.11.pdf"
+    }
+  },
+  {
+    "id": "it-cpi-20261130",
+    "date": "2026-11-30",
+    "at": "2026-11-30T10:00:00Z",
+    "title": "Inflação ao consumidor na Itália — prévia de novembro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Istat",
+      "url": "https://www.istat.it/wp-content/uploads/2026/01/CALENDARIO-COMUNICATI-2026_10.11.pdf"
+    }
+  },
+  {
+    "id": "it-ppi-20261130",
+    "date": "2026-11-30",
+    "at": "2026-11-30T11:00:00Z",
+    "title": "Preços ao produtor da indústria e da construção na Itália — outubro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Istat",
+      "url": "https://www.istat.it/wp-content/uploads/2026/01/CALENDARIO-COMUNICATI-2026_10.11.pdf"
+    }
+  },
+  {
+    "id": "ec-econ-20261130",
+    "date": "2026-11-30",
+    "at": "2026-11-30T14:30:00Z",
+    "title": "Christine Lagarde: audiência sobre política monetária no Parlamento Europeu",
+    "currency": "EUR",
+    "impact": "Alto",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pt.html"
+    }
+  },
+  {
+    "id": "ch-pmi-20261130",
+    "date": "2026-11-30",
+    "at": "2026-11-30T14:45:00Z",
+    "title": "Índice de atividade empresarial de Chicago (PMI) — novembro",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "ISM Chicago / MNI",
+      "url": "https://chicago.ismworld.org/news-publications/reports/research-survey/"
+    }
+  },
+  {
+    "id": "tx-tmos-20261130",
+    "date": "2026-11-30",
+    "at": "2026-11-30T15:30:00Z",
+    "title": "Pesquisa de atividade industrial do Texas — novembro",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Federal Reserve de Dallas",
+      "url": "https://www.dallasfed.org/research/surveys/tmos/"
+    }
+  },
+  {
+    "id": "ec-esrb-20261130",
+    "date": "2026-11-30",
+    "at": "2026-11-30T16:30:00Z",
+    "title": "Christine Lagarde: audiência sobre riscos ao sistema financeiro europeu",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pt.html"
+    }
+  },
+  {
+    "id": "fed-h10-20261130",
+    "date": "2026-11-30",
+    "at": "2026-11-30T21:15:00Z",
+    "title": "Taxas de câmbio de referência do Fed (H.10)",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-november.htm"
+    }
+  },
+  {
+    "id": "de-cpi-20261130",
+    "date": "2026-11-30",
+    "at": null,
+    "title": "Inflação ao consumidor na Alemanha — prévia de novembro",
+    "currency": "EUR",
+    "impact": "Alto",
+    "source": {
+      "label": "Destatis",
+      "url": "https://www.destatis.de/EN/Press/Dates/Weekly-Preview-Rebrush/_inhalt.html"
+    }
   }
 ];
