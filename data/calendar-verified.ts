@@ -412,13 +412,13 @@ export const verifiedEvents:CalendarEntry[]=[
   {
     "id": "de-cpi-20261130",
     "date": "2026-11-30",
-    "at": null,
+    "at": "2026-11-30T13:00:00Z",
     "title": "Inflação ao consumidor na Alemanha — prévia de novembro",
     "currency": "EUR",
     "impact": "Alto",
     "source": {
       "label": "Destatis",
-      "url": "https://www.destatis.de/EN/Press/Dates/Weekly-Preview-Rebrush/_inhalt.html"
+      "url": "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html"
     }
   }
 ];
