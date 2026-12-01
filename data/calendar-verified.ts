@@ -420,5 +420,149 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Destatis",
       "url": "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html"
     }
+  },
+  {
+    "id": "es-20261201",
+    "date": "2026-12-01",
+    "at": "2026-12-01T08:15:00Z",
+    "title": "PMI industrial da Espanha",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "S&P Global",
+      "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates"
+    }
+  },
+  {
+    "id": "it-20261201",
+    "date": "2026-12-01",
+    "at": "2026-12-01T08:45:00Z",
+    "title": "PMI industrial da Itália",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "S&P Global",
+      "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates"
+    }
+  },
+  {
+    "id": "fr-20261201",
+    "date": "2026-12-01",
+    "at": "2026-12-01T08:50:00Z",
+    "title": "PMI industrial da França",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "S&P Global",
+      "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates"
+    }
+  },
+  {
+    "id": "de-20261201",
+    "date": "2026-12-01",
+    "at": "2026-12-01T08:55:00Z",
+    "title": "PMI industrial da Alemanha",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "S&P Global",
+      "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates"
+    }
+  },
+  {
+    "id": "ea-20261201",
+    "date": "2026-12-01",
+    "at": "2026-12-01T09:00:00Z",
+    "title": "PMI industrial da zona do euro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "S&P Global",
+      "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates"
+    }
+  },
+  {
+    "id": "it-gdp-20261201",
+    "date": "2026-12-01",
+    "at": "2026-12-01T09:00:00Z",
+    "title": "PIB da Itália — contas do terceiro trimestre",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Istat",
+      "url": "https://www.istat.it/wp-content/uploads/2026/01/CALENDARIO-COMUNICATI-2026_10.11.pdf"
+    }
+  },
+  {
+    "id": "ea-hicp-20261201",
+    "date": "2026-12-01",
+    "at": "2026-12-01T10:00:00Z",
+    "title": "Inflação da zona do euro — prévia de novembro",
+    "currency": "EUR",
+    "impact": "Alto",
+    "source": {
+      "label": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap?lang=en"
+    }
+  },
+  {
+    "id": "buch-20261201",
+    "date": "2026-12-01",
+    "at": "2026-12-01T13:30:00Z",
+    "title": "Audiência de Claudia Buch sobre supervisão bancária europeia",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pt.html"
+    }
+  },
+  {
+    "id": "us-20261201",
+    "date": "2026-12-01",
+    "at": "2026-12-01T14:45:00Z",
+    "title": "PMI industrial dos EUA — S&P Global",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "S&P Global",
+      "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates"
+    }
+  },
+  {
+    "id": "us-ism-20261201",
+    "date": "2026-12-01",
+    "at": "2026-12-01T15:00:00Z",
+    "title": "PMI industrial dos EUA — ISM",
+    "currency": "USD",
+    "impact": "Alto",
+    "source": {
+      "label": "ISM",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+    }
+  },
+  {
+    "id": "us-census-20261201",
+    "date": "2026-12-01",
+    "at": "2026-12-01T15:00:00Z",
+    "title": "Gastos com construção nos EUA — outubro",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "U.S. Census Bureau",
+      "url": "https://www.census.gov/construction/c30/release.html"
+    }
+  },
+  {
+    "id": "us-tx-20261201",
+    "date": "2026-12-01",
+    "at": "2026-12-01T15:30:00Z",
+    "title": "Pesquisa de atividade do setor de serviços do Texas",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve de Dallas",
+      "url": "https://www.dallasfed.org/research/surveys/tssos"
+    }
   }
 ];
