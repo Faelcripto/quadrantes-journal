@@ -29,11 +29,22 @@ type Trade={id:string,date:string,asset:string,side:string,strategy:string,emoti
 type Data={trades:Trade[],strategies:{name:string,rules:string}[],capital:number,riskPercent:number,dailyLimit:number};
 const initial:Data={trades:[],strategies:quadrantesStrategies,capital:10000,riskPercent:1,dailyLimit:3};
 const emotionOptions=['Calmo','Impulsivo','Frustrado'];
-const today=()=>new Date().toISOString().slice(0,10);
+const brDay=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'});
+const today=()=>brDay.format(Date.now());
+const nyOffset=new Intl.DateTimeFormat('en',{timeZone:'America/New_York',timeZoneName:'shortOffset'});
+function tickmillDay(stamp:string){
+ const wall=Date.parse(stamp.replace(/\./g,'-').replace(' ','T')+'Z');
+ if(!Number.isFinite(wall))throw Error('Horário de fechamento inválido no relatório.');
+ // O servidor da Tickmill acompanha Nova York com sete horas de diferença.
+ const offset=(ms:number)=>nyOffset.formatToParts(ms).find(p=>p.type==='timeZoneName')?.value==='GMT-4'?3:2;
+ const utc=wall-offset(wall-offset(wall)*3600000)*3600000;
+ return brDay.format(utc);
+}
 const money=(n:number)=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'USD'}).format(n);
 const net=(t:Trade)=>t.pnl-t.fees;
 function parseMt5Html(html:string):Trade[]{
  const rows=Array.from(html.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi),m=>Array.from(m[1].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi),v=>v[1].replace(/<[^>]+>/g,'').replace(/&nbsp;/gi,' ').trim()));
+ const tickmill=rows.slice(0,30).some(row=>row.some(cell=>/\btickmill/i.test(cell)));
  const account=rows.find(r=>/^(Conta|Account):$/i.test(r[0]))?.[1]?.match(/^(\d+)\s*\(USD,/);
  const start=rows.findIndex(r=>r.length===1&&/^(Posições|Positions)$/i.test(r[0]));
  if(!account||start<0)throw Error('Use o relatório de Histórico do MT5 de uma conta em USD.');
@@ -41,14 +52,14 @@ function parseMt5Html(html:string):Trade[]{
  const result:Trade[]=[];
  for(const r of rows.slice(start+2)){if(!r[0]||r.length===1)break;
  if(r.length!==14||!/^\d+$/.test(r[1])||!['buy','sell'].includes(r[3])||!/^\d{4}\.\d{2}\.\d{2} /.test(r[9]))throw Error('Formato de posição não reconhecido. Nada foi importado.');
- const commission=n(r[11]),swap=n(r[12]),gross=n(r[13]);result.push({id:'mt5-'+account[1]+'-'+r[1],asset:r[2],side:r[3]==='buy'?'Compra':'Venda',date:r[9].slice(0,10).replaceAll('.','-'),quantity:n(r[5]),strategy:'—',pnl:Math.round((gross+swap+Math.max(0,commission))*100)/100,fees:Math.max(0,-commission),notes:'MT5 · Entrada '+r[0]+' a '+r[6]+' · Saída '+r[9]+' a '+r[10]+' · Bruto USD '+r[13]+' · Swap USD '+r[12]+' · Comissão USD '+r[11]});}
+ const commission=n(r[11]),swap=n(r[12]),gross=n(r[13]);result.push({id:'mt5-'+account[1]+'-'+r[1],asset:r[2],side:r[3]==='buy'?'Compra':'Venda',date:tickmill?tickmillDay(r[9]):r[9].slice(0,10).replaceAll('.','-'),quantity:n(r[5]),strategy:'—',pnl:Math.round((gross+swap+Math.max(0,commission))*100)/100,fees:Math.max(0,-commission),notes:'MT5 · Entrada '+r[0]+' a '+r[6]+' · Saída '+r[9]+' a '+r[10]+' · Bruto USD '+r[13]+' · Swap USD '+r[12]+' · Comissão USD '+r[11]});}
  if(!result.length)throw Error('Nenhuma posição encerrada encontrada.');return result;
 }
 const nav=[['Visão geral',LayoutDashboard],['Operações',BookOpen],['Curso',GraduationCap]] as const;
 function Picker({value,onChange,options,label}:{value:string,onChange:(s:string)=>void,options:string[],label:string}){return <Select value={value} onValueChange={onChange}><SelectTrigger aria-label={label}><SelectValue placeholder="Selecione"/></SelectTrigger><SelectContent>{options.map(x=><SelectItem key={x} value={x}>{x}</SelectItem>)}</SelectContent></Select>}
 function demoData():Data{const d=new Date(),m=d.toISOString().slice(0,7);return {...initial,trades:[185,240,-100,310,160,-100,280,420,-100,180,350,-100,260,190,-100,430,220,180].map((p,i)=>({id:'demo'+i,date:`${m}-${String(i+1).padStart(2,'0')}`,asset:['XAUUSD','EURUSD','BTCUSD'][i%3],side:i%3?'Compra':'Venda',strategy:initial.strategies[i%3].name,emotion:emotionOptions[i%3],pnl:p,fees:5,risk:100,followed:i%5!==0,notes:'Exemplo ilustrativo: confirmação após reteste da região marcada.'}))};}
 export default function Journal({user,content,isAdmin}:{user:string|null;content:SiteContent;isAdmin:boolean}){
-const [data,setData]=useState<Data>(initial),[demo,setDemo]=useState(true),[view,setView]=useState('Radar do dia'),[loading,setLoading]=useState(true),[error,setError]=useState(''),[saving,setSaving]=useState(false),[loaded,setLoaded]=useState(false),[notice,setNotice]=useState(''),[month,setMonth]=useState(new Date().toISOString().slice(0,7)),[strategy,setStrategy]=useState('Todas as estratégias'),[modal,setModal]=useState(false),[editing,setEditing]=useState<Trade|null>(null),[selectedDay,setSelectedDay]=useState<string|null>(null),[confirmDelete,setConfirmDelete]=useState(false);
+const [data,setData]=useState<Data>(initial),[demo,setDemo]=useState(true),[view,setView]=useState('Radar do dia'),[loading,setLoading]=useState(true),[error,setError]=useState(''),[saving,setSaving]=useState(false),[loaded,setLoaded]=useState(false),[notice,setNotice]=useState(''),[month,setMonth]=useState(today().slice(0,7)),[strategy,setStrategy]=useState('Todas as estratégias'),[modal,setModal]=useState(false),[editing,setEditing]=useState<Trade|null>(null),[selectedDay,setSelectedDay]=useState<string|null>(null),[confirmDelete,setConfirmDelete]=useState(false);
 const [grossInput,setGrossInput]=useState(''),[feesInput,setFeesInput]=useState('0');
 const [period,setPeriod]=useState('Mensal');
 const [courseTarget,setCourseTarget]=useState<string|undefined>(undefined);
