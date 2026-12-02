@@ -564,5 +564,125 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Federal Reserve de Dallas",
       "url": "https://www.dallasfed.org/research/surveys/tssos"
     }
+  },
+  {
+    "id": "bce-lagarde-20261202",
+    "date": "2026-12-02",
+    "at": "2026-12-02T08:40:00Z",
+    "title": "Discurso de Christine Lagarde no EMERGE Europe",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "bce-mir-20261202",
+    "date": "2026-12-02",
+    "at": "2026-12-02T09:00:00Z",
+    "title": "Taxas de juros bancárias na zona do euro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "eurostat-desemprego-20261202",
+    "date": "2026-12-02",
+    "at": "2026-12-02T10:00:00Z",
+    "title": "Taxa de desemprego da zona do euro — outubro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/main/news/euro-indicators/release-calendar?start=1795993200000&type=dayGridWeek"
+    }
+  },
+  {
+    "id": "us-adp-20261202",
+    "date": "2026-12-02",
+    "at": "2026-12-02T13:15:00Z",
+    "title": "Emprego no setor privado dos EUA (ADP) — novembro",
+    "currency": "USD",
+    "impact": "Alto",
+    "source": {
+      "label": "ADP Research",
+      "url": "https://mediacenter.adp.com/2026-11-04-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-86%2C000-Jobs-in-October"
+    }
+  },
+  {
+    "id": "us-qcew-20261202",
+    "date": "2026-12-02",
+    "at": "2026-12-02T15:00:00Z",
+    "title": "Emprego e salários por condado nos EUA — 2º trimestre",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    }
+  },
+  {
+    "id": "us-metro-20261202",
+    "date": "2026-12-02",
+    "at": "2026-12-02T15:00:00Z",
+    "title": "Emprego e desemprego nas regiões metropolitanas dos EUA — outubro",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    }
+  },
+  {
+    "id": "bce-lane-20261202",
+    "date": "2026-12-02",
+    "at": "2026-12-02T15:00:00Z",
+    "title": "Palestra e sessão de perguntas com Philip Lane (BCE)",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "us-eia-20261202",
+    "date": "2026-12-02",
+    "at": "2026-12-02T15:30:00Z",
+    "title": "Estoques semanais de petróleo dos EUA",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "EIA",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+    }
+  },
+  {
+    "id": "bce-schnabel-20261202",
+    "date": "2026-12-02",
+    "at": "2026-12-02T16:30:00Z",
+    "title": "Participação de Isabel Schnabel no painel Alemanha 2035",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "bce-vujcic-20261202",
+    "date": "2026-12-02",
+    "at": "2026-12-02T17:30:00Z",
+    "title": "Discurso de Boris Vujčić na conferência de estabilidade financeira do BCE",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
   }
 ];
