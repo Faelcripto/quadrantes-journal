@@ -684,5 +684,161 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "BCE",
       "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
     }
+  },
+  {
+    "id": "es-pmi-20261203",
+    "date": "2026-12-03",
+    "at": "2026-12-03T08:15:00Z",
+    "title": "PMI de serviços — Espanha",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "S&P Global",
+      "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates"
+    }
+  },
+  {
+    "id": "it-pmi-20261203",
+    "date": "2026-12-03",
+    "at": "2026-12-03T08:45:00Z",
+    "title": "PMI de serviços — Itália",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "S&P Global",
+      "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates"
+    }
+  },
+  {
+    "id": "fr-pmi-20261203",
+    "date": "2026-12-03",
+    "at": "2026-12-03T08:50:00Z",
+    "title": "PMI de serviços — França",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "S&P Global",
+      "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates"
+    }
+  },
+  {
+    "id": "de-pmi-20261203",
+    "date": "2026-12-03",
+    "at": "2026-12-03T08:55:00Z",
+    "title": "PMI de serviços — Alemanha",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "S&P Global",
+      "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates"
+    }
+  },
+  {
+    "id": "ea-pmi-20261203",
+    "date": "2026-12-03",
+    "at": "2026-12-03T09:00:00Z",
+    "title": "PMI de serviços — zona do euro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "S&P Global",
+      "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates"
+    }
+  },
+  {
+    "id": "ecb-lagarde-20261203",
+    "date": "2026-12-03",
+    "at": "2026-12-03T09:00:00Z",
+    "title": "Conversa com Christine Lagarde no Fórum Bellevue, em Berlim",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "ea-ppi-20261203",
+    "date": "2026-12-03",
+    "at": "2026-12-03T10:00:00Z",
+    "title": "Preços ao produtor industrial da zona do euro — outubro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-05112026-ap"
+    }
+  },
+  {
+    "id": "us-challenger-20261203",
+    "date": "2026-12-03",
+    "at": "2026-12-03T10:30:00Z",
+    "title": "Cortes de empregos anunciados nos EUA — novembro",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Challenger, Gray & Christmas",
+      "url": "https://www.challengergray.com/blog/2026-challenger-job-cut-report-release-calendar/"
+    }
+  },
+  {
+    "id": "us-claims-20261203",
+    "date": "2026-12-03",
+    "at": "2026-12-03T13:30:00Z",
+    "title": "Pedidos iniciais de seguro-desemprego nos EUA",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Federal Reserve de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-pmi-20261203",
+    "date": "2026-12-03",
+    "at": "2026-12-03T14:45:00Z",
+    "title": "PMI de serviços dos EUA — S&P Global",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "S&P Global",
+      "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates"
+    }
+  },
+  {
+    "id": "us-ism-20261203",
+    "date": "2026-12-03",
+    "at": "2026-12-03T15:00:00Z",
+    "title": "Índice ISM de atividade no setor de serviços dos EUA",
+    "currency": "USD",
+    "impact": "Alto",
+    "source": {
+      "label": "ISM",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+    }
+  },
+  {
+    "id": "us-orders-20261203",
+    "date": "2026-12-03",
+    "at": "2026-12-03T15:00:00Z",
+    "title": "Encomendas à indústria dos EUA — outubro",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "U.S. Census Bureau",
+      "url": "https://www.census.gov/manufacturing/m3/release_schedule.html"
+    }
+  },
+  {
+    "id": "us-gas-20261203",
+    "date": "2026-12-03",
+    "at": "2026-12-03T15:30:00Z",
+    "title": "Estoques semanais de gás natural nos EUA",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "EIA",
+      "url": "https://ir.eia.gov/ngs/schedule.html"
+    }
   }
 ];
