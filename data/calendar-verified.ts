@@ -840,5 +840,89 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "EIA",
       "url": "https://ir.eia.gov/ngs/schedule.html"
     }
+  },
+  {
+    "id": "eur-vujcic-20261204",
+    "date": "2026-12-04",
+    "at": "2026-12-04T08:15:00Z",
+    "title": "Abertura de Boris Vujčić (BCE) na conferência sobre inteligência artificial",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "eur-pmi-construcao-20261204",
+    "date": "2026-12-04",
+    "at": "2026-12-04T08:30:00Z",
+    "title": "PMI da construção — zona do euro, Alemanha, França e Itália",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "S&P Global",
+      "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates"
+    }
+  },
+  {
+    "id": "eur-lane-20261204",
+    "date": "2026-12-04",
+    "at": "2026-12-04T13:00:00Z",
+    "title": "Philip Lane (BCE) participa de painel sobre política fiscal europeia",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "us-payroll-20261204",
+    "date": "2026-12-04",
+    "at": "2026-12-04T13:30:00Z",
+    "title": "Emprego nos EUA: vagas não agrícolas e taxa de desemprego — novembro",
+    "currency": "USD",
+    "impact": "Alto",
+    "source": {
+      "label": "BLS",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    }
+  },
+  {
+    "id": "us-michigan-20261204",
+    "date": "2026-12-04",
+    "at": "2026-12-04T15:00:00Z",
+    "title": "Confiança do consumidor dos EUA — prévia de dezembro (Michigan)",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-gscpi-20261204",
+    "date": "2026-12-04",
+    "at": "2026-12-04T15:00:00Z",
+    "title": "Índice de pressão sobre as cadeias globais de suprimentos",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-nowcast-20261204",
+    "date": "2026-12-04",
+    "at": "2026-12-04T17:45:00Z",
+    "title": "Estimativa de crescimento do PIB dos EUA pelo Fed de Nova York",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
   }
 ];
