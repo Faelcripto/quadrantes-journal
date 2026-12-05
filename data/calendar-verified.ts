@@ -924,5 +924,17 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Fed de Nova York",
       "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
     }
+  },
+  {
+    "id": "eur-bce-lane-cepr-20261205",
+    "date": "2026-12-05",
+    "at": "2026-12-05T16:00:00Z",
+    "title": "Philip Lane (BCE) debate a volatilidade financeira e os riscos globais",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pt.html"
+    }
   }
 ];
