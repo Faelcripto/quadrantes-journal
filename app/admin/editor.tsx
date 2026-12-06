@@ -15,7 +15,7 @@ function template(key:string):Value{
  switch(key){
   case 'cards':return {id:crypto.randomUUID(),asset:'',timeframe:'H4',setup:'Correção',date:new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()),imageUrl:'',chartUrl:'',watch:'',invalidation:'',radarStatus:'Em observação'};
   case 'modules':return {title:'Novo módulo',description:'',lessons:[]};
-  case 'lessons':return {id:crypto.randomUUID(),title:'Nova aula',videoUrl:'',materialUrl:''};
+  case 'lessons':return {id:crypto.randomUUID(),title:'Nova aula',description:'',videoUrl:'',materialUrl:''};
   case 'news':return {id:crypto.randomUUID(),date:day,tag:'USD / EUR',title:'Nova notícia',summary:'',watch:'',source:{...source}};
   case 'events':return {id:crypto.randomUUID(),title:'Novo evento',currency:'USD',date:day,at:null,source:{...source},why:'',impact:'Não classificado',assets:[],explanation:'',favorable:'',unfavorable:'',caution:'',previous:'',forecast:'',actual:'',previousSource:{...source},forecastSource:{...source},actualSource:{...source}};
   case 'sources':return {...source};

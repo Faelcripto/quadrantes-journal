@@ -64,6 +64,7 @@ const [data,setData]=useState<Data>(initial),[demo,setDemo]=useState(true),[view
 const [grossInput,setGrossInput]=useState(''),[feesInput,setFeesInput]=useState('0');
 const [period,setPeriod]=useState('Mensal');
 const [courseTarget,setCourseTarget]=useState<string|undefined>(undefined);
+useEffect(()=>{if(view!=='Curso')setCourseTarget(undefined)},[view]);
 const [detail,setDetail]=useState<Trade|null>(null);
 const [importDialog,setImportDialog]=useState(false),[importRows,setImportRows]=useState<Trade[]>([]),[importError,setImportError]=useState('');
 const year=month.slice(0,4);
