@@ -936,5 +936,101 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Banco Central Europeu",
       "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pt.html"
     }
+  },
+  {
+    "id": "de-orders-20261207",
+    "date": "2026-12-07",
+    "at": "2026-12-07T07:00:00Z",
+    "title": "Pedidos e faturamento da indústria alemã — outubro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Destatis",
+      "url": "https://www.destatis.de/EN/Press/Dates/Weekly-Preview-Rebrush/_inhalt.html"
+    }
+  },
+  {
+    "id": "eur-sentix-20261207",
+    "date": "2026-12-07",
+    "at": "2026-12-07T09:30:00Z",
+    "title": "Confiança dos investidores na zona do euro — dezembro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "sentix",
+      "url": "https://www.sentix.de/en/economic-index"
+    }
+  },
+  {
+    "id": "eur-gdp-20261207",
+    "date": "2026-12-07",
+    "at": "2026-12-07T10:00:00Z",
+    "title": "PIB e emprego da zona do euro — 3º trimestre",
+    "currency": "EUR",
+    "impact": "Alto",
+    "source": {
+      "label": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/main/news/euro-indicators/release-calendar?start=1796598000000&type=dayGridWeek"
+    }
+  },
+  {
+    "id": "eur-services-20261207",
+    "date": "2026-12-07",
+    "at": "2026-12-07T10:00:00Z",
+    "title": "Produção do setor de serviços da zona do euro — setembro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/main/news/euro-indicators/release-calendar?start=1796598000000&type=dayGridWeek"
+    }
+  },
+  {
+    "id": "eur-buch-20261207",
+    "date": "2026-12-07",
+    "at": "2026-12-07T15:45:00Z",
+    "title": "Claudia Buch (BCE) participa do simpósio do CEPR em Paris",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "us-consumer-exp-20261207",
+    "date": "2026-12-07",
+    "at": "2026-12-07T16:00:00Z",
+    "title": "Expectativas dos consumidores dos EUA",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "eur-theurer-20261207",
+    "date": "2026-12-07",
+    "at": "2026-12-07T16:00:00Z",
+    "title": "Michael Theurer debate o futuro do dinheiro e das finanças na Europa",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Deutsche Bundesbank",
+      "url": "https://www.bundesbank.de/en/press/dates/cepr-paris-symposium-centre-for-economic-policy-research-cepr--957030"
+    }
+  },
+  {
+    "id": "us-g19-20261207",
+    "date": "2026-12-07",
+    "at": "2026-12-07T20:00:00Z",
+    "title": "Crédito ao consumidor nos EUA (G.19)",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
   }
 ];
