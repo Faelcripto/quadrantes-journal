@@ -1032,5 +1032,101 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     }
+  },
+  {
+    "id": "de-prod-20261208",
+    "date": "2026-12-08",
+    "at": "2026-12-08T07:00:00Z",
+    "title": "Produção industrial da Alemanha — outubro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Destatis",
+      "url": "https://www.destatis.de/EN/Press/Dates/Weekly-Preview-Rebrush/_inhalt.html"
+    }
+  },
+  {
+    "id": "us-adp-pulse-20261208",
+    "date": "2026-12-08",
+    "at": "2026-12-08T13:15:00Z",
+    "title": "Emprego no setor privado dos EUA — estimativa semanal da ADP",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "ADP",
+      "url": "https://mediacenter.adp.com/2026-11-24-ADP-National-Employment-Report-Preliminary-Estimate-for-November-7%2C-2026"
+    }
+  },
+  {
+    "id": "us-trade-20261208",
+    "date": "2026-12-08",
+    "at": "2026-12-08T13:30:00Z",
+    "title": "Balança comercial dos EUA: bens e serviços — outubro",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Bureau of Economic Analysis",
+      "url": "https://www.bea.gov/news/schedule"
+    }
+  },
+  {
+    "id": "us-productivity-20261208",
+    "date": "2026-12-08",
+    "at": "2026-12-08T13:30:00Z",
+    "title": "Produtividade e custos do trabalho nos EUA — revisão do 3º trimestre",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    }
+  },
+  {
+    "id": "eur-ecb-balance-20261208",
+    "date": "2026-12-08",
+    "at": "2026-12-08T14:00:00Z",
+    "title": "Balanço consolidado do Eurosistema",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "eur-ecb-app-pepp-20261208",
+    "date": "2026-12-08",
+    "at": "2026-12-08T14:00:00Z",
+    "title": "Carteiras de compra de ativos do BCE (APP e PEPP) — dados semanais e mensais",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "us-nfib-20261208",
+    "date": "2026-12-08",
+    "at": null,
+    "title": "Índice de otimismo das pequenas empresas dos EUA — novembro",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "NFIB",
+      "url": "https://www.nfib.com/media-resources/"
+    }
+  },
+  {
+    "id": "us-fomc-start-20261208",
+    "date": "2026-12-08",
+    "at": null,
+    "title": "Início da reunião do Fed — decisão de juros em 9/12",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
   }
 ];
