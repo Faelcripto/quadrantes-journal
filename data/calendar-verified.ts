@@ -1128,5 +1128,125 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     }
+  },
+  {
+    "id": "de-trade-20261209",
+    "date": "2026-12-09",
+    "at": "2026-12-09T07:00:00Z",
+    "title": "Comércio exterior da Alemanha — outubro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Destatis",
+      "url": "https://www.destatis.de/EN/Press/Dates/Weekly-Preview-Rebrush/_inhalt.html"
+    }
+  },
+  {
+    "id": "de-truck-20261209",
+    "date": "2026-12-09",
+    "at": "2026-12-09T07:00:00Z",
+    "title": "Tráfego de caminhões nas estradas pedagiadas da Alemanha — novembro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Destatis",
+      "url": "https://www.destatis.de/EN/Press/Dates/Weekly-Preview-Rebrush/_inhalt.html"
+    }
+  },
+  {
+    "id": "ecb-lagarde-20261209",
+    "date": "2026-12-09",
+    "at": "2026-12-09T09:10:00Z",
+    "title": "Entrevista de Christine Lagarde, presidente do BCE",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "ecb-lane-20261209",
+    "date": "2026-12-09",
+    "at": "2026-12-09T12:55:00Z",
+    "title": "Philip Lane, economista-chefe do BCE, participa do fórum do Financial Times",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "us-homes-20261209",
+    "date": "2026-12-09",
+    "at": "2026-12-09T15:00:00Z",
+    "title": "Vendas de imóveis usados nos EUA — novembro",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "National Association of Realtors",
+      "url": "https://www.nar.realtor/press-releases/nar-releases-2026-statistical-news-release-schedule"
+    }
+  },
+  {
+    "id": "us-wholesale-20261209",
+    "date": "2026-12-09",
+    "at": "2026-12-09T15:00:00Z",
+    "title": "Vendas e estoques no atacado dos EUA — outubro",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "U.S. Census Bureau",
+      "url": "https://www.census.gov/wholesale/release_schedule.html"
+    }
+  },
+  {
+    "id": "us-oil-20261209",
+    "date": "2026-12-09",
+    "at": "2026-12-09T15:30:00Z",
+    "title": "Estoques semanais de petróleo nos EUA",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "EIA",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+    }
+  },
+  {
+    "id": "ecb-elderson-20261209",
+    "date": "2026-12-09",
+    "at": "2026-12-09T18:00:00Z",
+    "title": "Frank Elderson (BCE) participa da cúpula Grand Continent",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "us-fomc-20261209",
+    "date": "2026-12-09",
+    "at": "2026-12-09T19:00:00Z",
+    "title": "Decisão de juros do Fed e projeções econômicas",
+    "currency": "USD",
+    "impact": "Alto",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
+  },
+  {
+    "id": "us-fomc-press-20261209",
+    "date": "2026-12-09",
+    "at": "2026-12-09T19:30:00Z",
+    "title": "Coletiva de imprensa do Fed após a decisão de juros",
+    "currency": "USD",
+    "impact": "Alto",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
   }
 ];
