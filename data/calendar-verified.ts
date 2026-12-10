@@ -1248,5 +1248,161 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     }
+  },
+  {
+    "id": "eur-long-rates-20261210",
+    "date": "2026-12-10",
+    "at": "2026-12-10T09:00:00Z",
+    "title": "Estatísticas de juros de longo prazo do BCE",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pt.html"
+    }
+  },
+  {
+    "id": "eur-pensions-20261210",
+    "date": "2026-12-10",
+    "at": "2026-12-10T09:00:00Z",
+    "title": "Fundos de pensão da zona do euro — estatísticas trimestrais",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pt.html"
+    }
+  },
+  {
+    "id": "us-cpi-20261210",
+    "date": "2026-12-10",
+    "at": "2026-12-10T13:30:00Z",
+    "title": "Inflação ao consumidor nos EUA (CPI) — novembro",
+    "currency": "USD",
+    "impact": "Alto",
+    "source": {
+      "label": "Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    }
+  },
+  {
+    "id": "us-earnings-20261210",
+    "date": "2026-12-10",
+    "at": "2026-12-10T13:30:00Z",
+    "title": "Salários reais nos EUA — novembro",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    }
+  },
+  {
+    "id": "us-claims-20261210",
+    "date": "2026-12-10",
+    "at": "2026-12-10T13:30:00Z",
+    "title": "Novos pedidos de seguro-desemprego nos EUA",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-state-income-20261210",
+    "date": "2026-12-10",
+    "at": "2026-12-10T13:30:00Z",
+    "title": "Consumo e renda pessoal em termos reais por estado dos EUA — 2025",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Bureau of Economic Analysis",
+      "url": "https://www.bea.gov/news/schedule"
+    }
+  },
+  {
+    "id": "eur-eurogroup-20261210",
+    "date": "2026-12-10",
+    "at": "2026-12-10T14:00:00Z",
+    "title": "Reunião do Eurogrupo sobre a economia e os orçamentos da zona do euro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Conselho da União Europeia",
+      "url": "https://www.consilium.europa.eu/pt/press/press-releases/2026/12/09/media-advisory-eurogroup-meeting-of-10-december-and-economic-and-financial-affairs-council-of-11-december-2026/"
+    }
+  },
+  {
+    "id": "eur-elderson-20261210",
+    "date": "2026-12-10",
+    "at": "2026-12-10T14:00:00Z",
+    "title": "Frank Elderson (BCE) debate a competitividade dos bancos",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pt.html"
+    }
+  },
+  {
+    "id": "us-fed-capital-20261210",
+    "date": "2026-12-10",
+    "at": "2026-12-10T15:00:00Z",
+    "title": "Fed debate as regras de capital dos bancos",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm"
+    }
+  },
+  {
+    "id": "eur-eurogroup-growth-20261210",
+    "date": "2026-12-10",
+    "at": "2026-12-10T16:15:00Z",
+    "title": "Sessão ampliada do Eurogrupo sobre IA, produtividade e crescimento",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Conselho da União Europeia",
+      "url": "https://www.consilium.europa.eu/pt/press/press-releases/2026/12/09/media-advisory-eurogroup-meeting-of-10-december-and-economic-and-financial-affairs-council-of-11-december-2026/"
+    }
+  },
+  {
+    "id": "us-wei-20261210",
+    "date": "2026-12-10",
+    "at": "2026-12-10T16:30:00Z",
+    "title": "Índice semanal de atividade econômica dos EUA",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-z1-20261210",
+    "date": "2026-12-10",
+    "at": "2026-12-10T17:00:00Z",
+    "title": "Contas financeiras dos EUA (Z.1)",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
+  },
+  {
+    "id": "eur-eurogroup-press-20261210",
+    "date": "2026-12-10",
+    "at": "2026-12-10T18:00:00Z",
+    "title": "Coletiva de imprensa do Eurogrupo (horário aproximado)",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Conselho da União Europeia",
+      "url": "https://www.consilium.europa.eu/pt/press/press-releases/2026/12/09/media-advisory-eurogroup-meeting-of-10-december-and-economic-and-financial-affairs-council-of-11-december-2026/"
+    }
   }
 ];
