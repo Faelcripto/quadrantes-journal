@@ -1404,5 +1404,149 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Conselho da União Europeia",
       "url": "https://www.consilium.europa.eu/pt/press/press-releases/2026/12/09/media-advisory-eurogroup-meeting-of-10-december-and-economic-and-financial-affairs-council-of-11-december-2026/"
     }
+  },
+  {
+    "id": "fr-cpi-20261211",
+    "date": "2026-12-11",
+    "at": "2026-12-11T07:45:00Z",
+    "title": "Inflação ao consumidor na França — resultado final de novembro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Insee",
+      "url": "https://www.insee.fr/fr/statistiques/9161375"
+    }
+  },
+  {
+    "id": "it-production-20261211",
+    "date": "2026-12-11",
+    "at": "2026-12-11T09:00:00Z",
+    "title": "Produção industrial da Itália — outubro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Istat",
+      "url": "https://www.istat.it/wp-content/uploads/2026/01/CALENDARIO-COMUNICATI-2026_10.11.pdf"
+    }
+  },
+  {
+    "id": "eur-pay-20261211",
+    "date": "2026-12-11",
+    "at": "2026-12-11T09:00:00Z",
+    "title": "Estatísticas trimestrais de pagamentos do BCE",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "eu-efta-20261211",
+    "date": "2026-12-11",
+    "at": "2026-12-11T09:00:00Z",
+    "title": "Diálogo anual dos ministros das Finanças da UE e da Associação Europeia de Livre Comércio",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Conselho da União Europeia",
+      "url": "https://www.consilium.europa.eu/pt/press/press-releases/2026/12/09/media-advisory-eurogroup-meeting-of-10-december-and-economic-and-financial-affairs-council-of-11-december-2026/"
+    }
+  },
+  {
+    "id": "eu-ecofin-20261211",
+    "date": "2026-12-11",
+    "at": "2026-12-11T10:00:00Z",
+    "title": "Reunião dos ministros da Economia e das Finanças da UE (Ecofin)",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Conselho da União Europeia",
+      "url": "https://www.consilium.europa.eu/pt/press/press-releases/2026/12/09/media-advisory-eurogroup-meeting-of-10-december-and-economic-and-financial-affairs-council-of-11-december-2026/"
+    }
+  },
+  {
+    "id": "it-labor-20261211",
+    "date": "2026-12-11",
+    "at": "2026-12-11T10:00:00Z",
+    "title": "Mercado de trabalho da Itália — 3º trimestre",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Istat",
+      "url": "https://www.istat.it/wp-content/uploads/2026/01/CALENDARIO-COMUNICATI-2026_10.11.pdf"
+    }
+  },
+  {
+    "id": "it-exports-20261211",
+    "date": "2026-12-11",
+    "at": "2026-12-11T11:00:00Z",
+    "title": "Exportações das regiões italianas — janeiro a setembro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Istat",
+      "url": "https://www.istat.it/wp-content/uploads/2026/01/CALENDARIO-COMUNICATI-2026_10.11.pdf"
+    }
+  },
+  {
+    "id": "eu-ecofin-press-20261211",
+    "date": "2026-12-11",
+    "at": "2026-12-11T12:15:00Z",
+    "title": "Coletiva de imprensa do Ecofin (horário aproximado)",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Conselho da União Europeia",
+      "url": "https://www.consilium.europa.eu/pt/press/press-releases/2026/12/09/media-advisory-eurogroup-meeting-of-10-december-and-economic-and-financial-affairs-council-of-11-december-2026/"
+    }
+  },
+  {
+    "id": "us-dsge-20261211",
+    "date": "2026-12-11",
+    "at": "2026-12-11T14:00:00Z",
+    "title": "Projeções econômicas do modelo DSGE do Fed de Nova York",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-nowcast-20261211",
+    "date": "2026-12-11",
+    "at": "2026-12-11T17:45:00Z",
+    "title": "Estimativa de crescimento do PIB dos EUA pelo Fed de Nova York",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-waller-20261211",
+    "date": "2026-12-11",
+    "at": "2026-12-11T19:00:00Z",
+    "title": "Christopher Waller (Fed) debate sistemas de pagamento",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
+  },
+  {
+    "id": "us-cook-20261211",
+    "date": "2026-12-11",
+    "at": "2026-12-11T19:15:00Z",
+    "title": "Lisa Cook (Fed) fala sobre a análise da estabilidade financeira",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
   }
 ];
