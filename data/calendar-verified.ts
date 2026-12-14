@@ -1548,5 +1548,41 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     }
+  },
+  {
+    "id": "eu-csec-20261214",
+    "date": "2026-12-14",
+    "at": "2026-12-14T09:00:00Z",
+    "title": "Emissões de títulos na área do euro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.es.html"
+    }
+  },
+  {
+    "id": "us-h10-20261214",
+    "date": "2026-12-14",
+    "at": "2026-12-14T21:15:00Z",
+    "title": "Taxas de câmbio: boletim semanal do Fed (H.10)",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    }
+  },
+  {
+    "id": "us-g20-20261214",
+    "date": "2026-12-14",
+    "at": null,
+    "title": "Cúpula do G20 em Miami — primeiro dia",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Conselho Europeu",
+      "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+    }
   }
 ];
