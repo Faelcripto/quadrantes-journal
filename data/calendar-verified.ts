@@ -1584,5 +1584,137 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Conselho Europeu",
       "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
     }
+  },
+  {
+    "id": "eu-industrial-20261215",
+    "date": "2026-12-15",
+    "at": "2026-12-15T10:00:00Z",
+    "title": "Produção industrial da zona do euro — outubro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/4-16112026-ap"
+    }
+  },
+  {
+    "id": "de-zew-20261215",
+    "date": "2026-12-15",
+    "at": "2026-12-15T10:05:00Z",
+    "title": "Expectativas econômicas na Alemanha — pesquisa ZEW",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "ZEW",
+      "url": "https://www.zew.de/en/press/latest-press-releases/2026-release-dates-for-zew-indicator-of-economic-sentiment-fixed"
+    }
+  },
+  {
+    "id": "eu-ras-20261215",
+    "date": "2026-12-15",
+    "at": "2026-12-15T11:00:00Z",
+    "title": "Reservas internacionais e liquidez em moeda estrangeira do Eurosistema",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html"
+    }
+  },
+  {
+    "id": "us-ppi-20261215",
+    "date": "2026-12-15",
+    "at": "2026-12-15T13:30:00Z",
+    "title": "Inflação ao produtor dos EUA (PPI) — novembro",
+    "currency": "USD",
+    "impact": "Alto",
+    "source": {
+      "label": "BLS",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    }
+  },
+  {
+    "id": "us-empire-20261215",
+    "date": "2026-12-15",
+    "at": "2026-12-15T13:30:00Z",
+    "title": "Atividade industrial de Nova York — índice Empire State",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "eu-app-20261215",
+    "date": "2026-12-15",
+    "at": "2026-12-15T14:00:00Z",
+    "title": "Atualização dos programas de compra de ativos do BCE (APP e PEPP)",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.et.html"
+    }
+  },
+  {
+    "id": "eu-balance-20261215",
+    "date": "2026-12-15",
+    "at": "2026-12-15T14:00:00Z",
+    "title": "Balanço financeiro consolidado do Eurosistema",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.et.html"
+    }
+  },
+  {
+    "id": "us-bowman-20261215",
+    "date": "2026-12-15",
+    "at": "2026-12-15T15:00:00Z",
+    "title": "Michelle Bowman (Fed) depõe no Senado sobre supervisão bancária",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Senado dos EUA",
+      "url": "https://www.banking.senate.gov/hearings/oversight-of-prudential-regulators/"
+    }
+  },
+  {
+    "id": "de-wholesale-20261215",
+    "date": "2026-12-15",
+    "at": null,
+    "title": "Preços no atacado na Alemanha — novembro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Destatis",
+      "url": "https://www.destatis.de/EN/Press/Dates/Weekly-Preview-Rebrush/_inhalt.html"
+    }
+  },
+  {
+    "id": "de-services-20261215",
+    "date": "2026-12-15",
+    "at": null,
+    "title": "Faturamento do setor de serviços na Alemanha — setembro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Destatis",
+      "url": "https://www.destatis.de/EN/Press/Dates/Weekly-Preview-Rebrush/_inhalt.html"
+    }
+  },
+  {
+    "id": "us-g20-20261215",
+    "date": "2026-12-15",
+    "at": null,
+    "title": "Cúpula do G20 em Miami — segundo dia",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Conselho Europeu",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/weekly-schedule-of-president-antonio-costa/"
+    }
   }
 ];
