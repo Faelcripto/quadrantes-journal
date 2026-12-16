@@ -1716,5 +1716,173 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Conselho Europeu",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/weekly-schedule-of-president-antonio-costa/"
     }
+  },
+  {
+    "id": "it-cpi-20261216",
+    "date": "2026-12-16",
+    "at": "2026-12-16T09:00:00Z",
+    "title": "Inflação ao consumidor na Itália — resultado final de novembro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Istat",
+      "url": "https://www.istat.it/wp-content/uploads/2026/01/CALENDARIO-COMUNICATI-2026_10.11.pdf"
+    }
+  },
+  {
+    "id": "it-trade-20261216",
+    "date": "2026-12-16",
+    "at": "2026-12-16T10:00:00Z",
+    "title": "Comércio exterior e preços de importação da Itália — outubro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Istat",
+      "url": "https://www.istat.it/wp-content/uploads/2026/01/CALENDARIO-COMUNICATI-2026_10.11.pdf"
+    }
+  },
+  {
+    "id": "eu-trade-20261216",
+    "date": "2026-12-16",
+    "at": "2026-12-16T10:00:00Z",
+    "title": "Balança comercial de bens da zona do euro — outubro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar?indicator=International+trade+in+goods"
+    }
+  },
+  {
+    "id": "eu-vac-20261216",
+    "date": "2026-12-16",
+    "at": "2026-12-16T10:00:00Z",
+    "title": "Taxa de vagas de emprego não preenchidas na zona do euro — 3º trimestre",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/3-15092026-bp"
+    }
+  },
+  {
+    "id": "us-retail-20261216",
+    "date": "2026-12-16",
+    "at": "2026-12-16T13:30:00Z",
+    "title": "Vendas no varejo dos EUA — estimativa inicial",
+    "currency": "USD",
+    "impact": "Alto",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-leaders-20261216",
+    "date": "2026-12-16",
+    "at": "2026-12-16T13:30:00Z",
+    "title": "Pesquisa do Fed de Nova York com empresas do setor de serviços",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-industrial-20261216",
+    "date": "2026-12-16",
+    "at": "2026-12-16T14:15:00Z",
+    "title": "Produção industrial e utilização da capacidade nos EUA",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-invent-20261216",
+    "date": "2026-12-16",
+    "at": "2026-12-16T15:00:00Z",
+    "title": "Estoques das empresas nos EUA",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-outlook-20261216",
+    "date": "2026-12-16",
+    "at": "2026-12-16T15:00:00Z",
+    "title": "Riscos para as perspectivas econômicas dos EUA — Fed de Nova York",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-energy-20261216",
+    "date": "2026-12-16",
+    "at": "2026-12-16T15:30:00Z",
+    "title": "Pesquisa sobre o setor de energia — Fed de Dallas",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-oil-20261216",
+    "date": "2026-12-16",
+    "at": "2026-12-16T15:30:00Z",
+    "title": "Estoques semanais de petróleo dos EUA",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "EIA",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+    }
+  },
+  {
+    "id": "eu-pmi-20261216",
+    "date": "2026-12-16",
+    "at": null,
+    "title": "Prévia do PMI da zona do euro — dezembro",
+    "currency": "EUR",
+    "impact": "Alto",
+    "source": {
+      "label": "S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/resilient-growth-and-stubborn-inflation-five-things-to-watch-in-the-december-pmis"
+    }
+  },
+  {
+    "id": "us-pmi-20261216",
+    "date": "2026-12-16",
+    "at": null,
+    "title": "Prévia do PMI dos EUA — dezembro",
+    "currency": "USD",
+    "impact": "Alto",
+    "source": {
+      "label": "S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/resilient-growth-and-stubborn-inflation-five-things-to-watch-in-the-december-pmis"
+    }
+  },
+  {
+    "id": "eu-ecbmeeting-20261216",
+    "date": "2026-12-16",
+    "at": null,
+    "title": "Início da reunião de política monetária do BCE — sem anúncio de juros neste dia",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    }
   }
 ];
