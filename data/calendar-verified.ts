@@ -1884,5 +1884,209 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Banco Central Europeu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
     }
+  },
+  {
+    "id": "eu-funds-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T09:00:00Z",
+    "title": "Estatísticas dos fundos de investimento da zona do euro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pt.html"
+    }
+  },
+  {
+    "id": "de-ifo-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T09:30:00Z",
+    "title": "Índice Ifo de confiança das empresas na Alemanha",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Instituto Ifo",
+      "url": "https://www.ifo.de/en/ifo-business-climate-index-germany-december-2026"
+    }
+  },
+  {
+    "id": "eu-hicp-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T10:00:00Z",
+    "title": "Inflação ao consumidor na zona do euro — dados finais de novembro",
+    "currency": "EUR",
+    "impact": "Alto",
+    "source": {
+      "label": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-ap"
+    }
+  },
+  {
+    "id": "eu-labour-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T10:00:00Z",
+    "title": "Custo da mão de obra na zona do euro — 3º trimestre",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/main/news/euro-indicators/release-calendar?start=1797202800000&type=dayGridWeek"
+    }
+  },
+  {
+    "id": "it-housing-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T10:00:00Z",
+    "title": "Preços dos imóveis residenciais na Itália — 3º trimestre",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Istat",
+      "url": "https://www.istat.it/wp-content/uploads/2026/01/CALENDARIO-COMUNICATI-2026_10.11.pdf"
+    }
+  },
+  {
+    "id": "eu-rates-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T13:15:00Z",
+    "title": "Decisão de juros do Banco Central Europeu",
+    "currency": "EUR",
+    "impact": "Alto",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pt.html"
+    }
+  },
+  {
+    "id": "us-claims-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T13:30:00Z",
+    "title": "Pedidos iniciais de seguro-desemprego nos EUA",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-tradeprices-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T13:30:00Z",
+    "title": "Preços de importação e exportação dos EUA — novembro",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/ximpim.htm"
+    }
+  },
+  {
+    "id": "us-housing-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T13:30:00Z",
+    "title": "Construção residencial nos EUA: obras iniciadas e licenças — novembro",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Census Bureau",
+      "url": "https://www.census.gov/construction/soc/schedule.html"
+    }
+  },
+  {
+    "id": "us-philly-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T13:30:00Z",
+    "title": "Atividade industrial na região da Filadélfia — pesquisa do Fed",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "eu-presser-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T13:45:00Z",
+    "title": "Coletiva do BCE sobre a decisão de juros",
+    "currency": "EUR",
+    "impact": "Alto",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pt.html"
+    }
+  },
+  {
+    "id": "eu-proj-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T14:45:00Z",
+    "title": "Projeções de inflação e crescimento do Eurosistema",
+    "currency": "EUR",
+    "impact": "Alto",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pt.html"
+    }
+  },
+  {
+    "id": "us-pending-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T15:00:00Z",
+    "title": "Contratos de venda de imóveis pendentes nos EUA",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-reserves-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T15:00:00Z",
+    "title": "Demanda dos bancos por reservas — indicador do Fed de Nova York",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "eu-podcast-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T15:15:00Z",
+    "title": "Christine Lagarde explica a decisão do BCE no podcast Euro Matters",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pt.html"
+    }
+  },
+  {
+    "id": "us-wei-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T16:30:00Z",
+    "title": "Índice semanal de atividade econômica dos EUA",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-scoos-20261217",
+    "date": "2026-12-17",
+    "at": "2026-12-17T19:00:00Z",
+    "title": "Pesquisa do Fed sobre condições de financiamento de intermediários financeiros",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    }
   }
 ];
