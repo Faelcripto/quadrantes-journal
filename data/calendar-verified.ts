@@ -2088,5 +2088,209 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
     }
+  },
+  {
+    "id": "de-ppi-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T07:00:00Z",
+    "title": "Preços ao produtor industrial na Alemanha — novembro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Destatis",
+      "url": "https://www.destatis.de/EN/Press/Dates/Weekly-Preview-Rebrush/_inhalt.html"
+    }
+  },
+  {
+    "id": "de-trade-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T07:00:00Z",
+    "title": "Comércio exterior da Alemanha — dados detalhados de outubro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Destatis",
+      "url": "https://www.destatis.de/EN/Press/Dates/Weekly-Preview-Rebrush/_inhalt.html"
+    }
+  },
+  {
+    "id": "de-sppi-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T07:00:00Z",
+    "title": "Preços ao produtor de serviços na Alemanha — 3º trimestre",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Destatis",
+      "url": "https://www.destatis.de/EN/Press/Dates/Weekly-Preview-Rebrush/_inhalt.html"
+    }
+  },
+  {
+    "id": "de-permits-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T07:00:00Z",
+    "title": "Licenças de construção na Alemanha — outubro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Destatis",
+      "url": "https://www.destatis.de/EN/Press/Dates/Weekly-Preview-Rebrush/_inhalt.html"
+    }
+  },
+  {
+    "id": "de-hospitality-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T07:00:00Z",
+    "title": "Faturamento de hospedagem e alimentação na Alemanha — outubro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Destatis",
+      "url": "https://www.destatis.de/EN/Press/Dates/Weekly-Preview-Rebrush/_inhalt.html"
+    }
+  },
+  {
+    "id": "eu-bop-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T09:00:00Z",
+    "title": "Balanço de pagamentos da zona do euro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pl.html"
+    }
+  },
+  {
+    "id": "eu-wages-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T09:00:00Z",
+    "title": "Indicador de salários negociados do BCE",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pl.html"
+    }
+  },
+  {
+    "id": "eu-sma-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T09:00:00Z",
+    "title": "Pesquisa do BCE com analistas de política monetária — dezembro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pl.html"
+    }
+  },
+  {
+    "id": "it-turnover-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T09:00:00Z",
+    "title": "Faturamento da indústria e dos serviços na Itália — outubro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Istat",
+      "url": "https://www.istat.it/wp-content/uploads/2026/01/CALENDARIO-COMUNICATI-2026_10.11.pdf"
+    }
+  },
+  {
+    "id": "de-outlook-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T10:00:00Z",
+    "title": "Projeções do Bundesbank para a economia alemã",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Deutsche Bundesbank",
+      "url": "https://www.bundesbank.de/en/press/dates/publication-of-selected-articles-bundesbank-monthly-report-december-2026--929476"
+    }
+  },
+  {
+    "id": "eu-construction-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T10:00:00Z",
+    "title": "Produção da construção na zona do euro — outubro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/4-19112026-ap"
+    }
+  },
+  {
+    "id": "it-construction-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T10:00:00Z",
+    "title": "Produção da construção na Itália — outubro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Istat",
+      "url": "https://www.istat.it/wp-content/uploads/2026/01/CALENDARIO-COMUNICATI-2026_10.11.pdf"
+    }
+  },
+  {
+    "id": "us-external-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T13:30:00Z",
+    "title": "Transações e posição de investimento internacional dos EUA — 3º trimestre",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "BEA",
+      "url": "https://www.bea.gov/news/schedule"
+    }
+  },
+  {
+    "id": "us-mich-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T15:00:00Z",
+    "title": "Confiança do consumidor nos EUA — pesquisa final de Michigan",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-laus-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T15:00:00Z",
+    "title": "Emprego e desemprego por estado nos EUA — novembro",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/laus.htm"
+    }
+  },
+  {
+    "id": "us-consumption-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T15:00:00Z",
+    "title": "Gastos dos consumidores por estado nos EUA — estatística trimestral experimental",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "BEA",
+      "url": "https://www.bea.gov/news/schedule"
+    }
+  },
+  {
+    "id": "us-nowcast-20261218",
+    "date": "2026-12-18",
+    "at": "2026-12-18T17:45:00Z",
+    "title": "Estimativa de crescimento do PIB dos EUA pelo Fed de Nova York",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
   }
 ];
