@@ -2292,5 +2292,101 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Fed de Nova York",
       "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
     }
+  },
+  {
+    "id": "eu-gfs-20261221",
+    "date": "2026-12-21",
+    "at": "2026-12-21T09:00:00Z",
+    "title": "Indicadores mensais de títulos da dívida pública da zona do euro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.nl.html"
+    }
+  },
+  {
+    "id": "eu-lane-20261221",
+    "date": "2026-12-21",
+    "at": "2026-12-21T11:30:00Z",
+    "title": "Palestra de Philip Lane, do BCE, no Banco Central da Irlanda",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.nl.html"
+    }
+  },
+  {
+    "id": "us-cfnai-20261221",
+    "date": "2026-12-21",
+    "at": "2026-12-21T13:30:00Z",
+    "title": "Índice de atividade econômica nacional do Fed de Chicago — novembro",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Fed de Chicago",
+      "url": "https://www.chicagofed.org/research/data/data-release-calendar"
+    }
+  },
+  {
+    "id": "us-sce-20261221",
+    "date": "2026-12-21",
+    "at": "2026-12-21T16:00:00Z",
+    "title": "Pesquisa do Fed de Nova York sobre o mercado de trabalho",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26"
+    }
+  },
+  {
+    "id": "us-cp-20261221",
+    "date": "2026-12-21",
+    "at": "2026-12-21T18:00:00Z",
+    "title": "Boletim do Fed sobre títulos de dívida de curto prazo das empresas",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    }
+  },
+  {
+    "id": "us-h10-20261221",
+    "date": "2026-12-21",
+    "at": "2026-12-21T21:15:00Z",
+    "title": "Taxas de câmbio: boletim semanal do Fed (H.10)",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    }
+  },
+  {
+    "id": "us-h15-20261221",
+    "date": "2026-12-21",
+    "at": "2026-12-21T21:15:00Z",
+    "title": "Taxas de juros de referência do mercado dos EUA (H.15)",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    }
+  },
+  {
+    "id": "eu-confidence-20261221",
+    "date": "2026-12-21",
+    "at": null,
+    "title": "Prévia da confiança do consumidor na zona do euro — dezembro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Comissão Europeia",
+      "url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys_en"
+    }
   }
 ];
