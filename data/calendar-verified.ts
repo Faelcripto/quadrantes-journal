@@ -2388,5 +2388,101 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Comissão Europeia",
       "url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys_en"
     }
+  },
+  {
+    "id": "it-ppi-20261222",
+    "date": "2026-12-22",
+    "at": "2026-12-22T09:00:00Z",
+    "title": "Preços ao produtor na indústria e na construção da Itália — novembro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Istat",
+      "url": "https://www.istat.it/wp-content/uploads/2026/01/CALENDARIO-COMUNICATI-2026_10.11.pdf"
+    }
+  },
+  {
+    "id": "philly-nonmanufacturing-20261222",
+    "date": "2026-12-22",
+    "at": "2026-12-22T13:30:00Z",
+    "title": "Atividade não industrial na região do Fed da Filadélfia",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "ecb-app-pepp-20261222",
+    "date": "2026-12-22",
+    "at": "2026-12-22T14:00:00Z",
+    "title": "Carteiras de compra de ativos do BCE (APP e PEPP) — atualização semanal",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "ecb-balance-20261222",
+    "date": "2026-12-22",
+    "at": "2026-12-22T14:00:00Z",
+    "title": "Balanço consolidado do Eurosistema",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "cb-confidence-20261222",
+    "date": "2026-12-22",
+    "at": "2026-12-22T15:00:00Z",
+    "title": "Confiança do consumidor nos EUA — The Conference Board",
+    "currency": "USD",
+    "impact": "Alto",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "richmond-manufacturing-20261222",
+    "date": "2026-12-22",
+    "at": "2026-12-22T15:00:00Z",
+    "title": "Atividade industrial na região do Fed de Richmond",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "chicago-cfsec-20261222",
+    "date": "2026-12-22",
+    "at": "2026-12-22T15:00:00Z",
+    "title": "Condições econômicas na região do Fed de Chicago — dezembro",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Chicago",
+      "url": "https://www.chicagofed.org/research/data/data-release-calendar"
+    }
+  },
+  {
+    "id": "fed-h6-20261222",
+    "date": "2026-12-22",
+    "at": "2026-12-22T18:00:00Z",
+    "title": "Oferta de moeda nos EUA — agregados monetários (H.6)",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    }
   }
 ];
