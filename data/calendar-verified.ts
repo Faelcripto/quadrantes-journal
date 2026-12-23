@@ -2484,5 +2484,125 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
     }
+  },
+  {
+    "id": "es-pib-20261223",
+    "date": "2026-12-23",
+    "at": "2026-12-23T08:00:00Z",
+    "title": "PIB da Espanha — 3º trimestre",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "INE (Espanha)",
+      "url": "https://www.ine.es/dynt3/Calendario/calenHTML.htm"
+    }
+  },
+  {
+    "id": "es-ipri-20261223",
+    "date": "2026-12-23",
+    "at": "2026-12-23T08:00:00Z",
+    "title": "Preços industriais na Espanha — novembro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "INE (Espanha)",
+      "url": "https://www.ine.es/dynt3/Calendario/calenHTML.htm"
+    }
+  },
+  {
+    "id": "it-extra-ue-20261223",
+    "date": "2026-12-23",
+    "at": "2026-12-23T09:00:00Z",
+    "title": "Comércio da Itália com países fora da União Europeia — novembro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Istat",
+      "url": "https://www.istat.it/wp-content/uploads/2026/01/CALENDARIO-COMUNICATI-2026_10.11.pdf"
+    }
+  },
+  {
+    "id": "us-pce-20261223",
+    "date": "2026-12-23",
+    "at": "2026-12-23T13:30:00Z",
+    "title": "Inflação PCE, renda e gastos pessoais nos EUA — novembro",
+    "currency": "USD",
+    "impact": "Alto",
+    "source": {
+      "label": "BEA",
+      "url": "https://www.bea.gov/news/schedule?full=1"
+    }
+  },
+  {
+    "id": "us-gdp-20261223",
+    "date": "2026-12-23",
+    "at": "2026-12-23T13:30:00Z",
+    "title": "PIB dos EUA (3ª estimativa) e lucros das empresas — 3º trimestre",
+    "currency": "USD",
+    "impact": "Alto",
+    "source": {
+      "label": "BEA",
+      "url": "https://www.bea.gov/news/schedule?full=1"
+    }
+  },
+  {
+    "id": "us-durable-20261223",
+    "date": "2026-12-23",
+    "at": "2026-12-23T13:30:00Z",
+    "title": "Pedidos de bens duráveis nos EUA — prévia de novembro",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-nfci-20261223",
+    "date": "2026-12-23",
+    "at": "2026-12-23T13:30:00Z",
+    "title": "Índice de condições financeiras dos EUA — semana encerrada em 18/12",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Chicago",
+      "url": "https://www.chicagofed.org/research/data/data-release-calendar"
+    }
+  },
+  {
+    "id": "us-new-homes-20261223",
+    "date": "2026-12-23",
+    "at": "2026-12-23T15:00:00Z",
+    "title": "Vendas de casas novas nos EUA — novembro",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-cmdi-20261223",
+    "date": "2026-12-23",
+    "at": "2026-12-23T15:00:00Z",
+    "title": "Índice de estresse no mercado de títulos de dívida das empresas dos EUA",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-eia-wpsr-20261223",
+    "date": "2026-12-23",
+    "at": "2026-12-23T15:30:00Z",
+    "title": "Estoques semanais de petróleo bruto nos EUA",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "EIA",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+    }
   }
 ];
