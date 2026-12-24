@@ -2604,5 +2604,65 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "EIA",
       "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
     }
+  },
+  {
+    "id": "ny-mct-20261224",
+    "date": "2026-12-24",
+    "at": "2026-12-24T15:00:00Z",
+    "title": "Inflação tendencial nos EUA — estimativa do Fed de Nova York",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "us-wei-20261224",
+    "date": "2026-12-24",
+    "at": "2026-12-24T16:30:00Z",
+    "title": "Índice semanal de atividade econômica dos EUA (WEI)",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "ny-nowcast-20261224",
+    "date": "2026-12-24",
+    "at": "2026-12-24T17:45:00Z",
+    "title": "Estimativa do Fed de Nova York para o PIB dos EUA (Nowcast)",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Fed de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "nyse-early-close-20261224",
+    "date": "2026-12-24",
+    "at": "2026-12-24T18:00:00Z",
+    "title": "Bolsa de Nova York: encerramento antecipado do pregão regular de ações",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "NYSE",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    }
+  },
+  {
+    "id": "ecb-christmas-eve-20261224",
+    "date": "2026-12-24",
+    "at": null,
+    "title": "Véspera de Natal: feriado no Banco Central Europeu",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
   }
 ];
