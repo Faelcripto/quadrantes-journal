@@ -2664,5 +2664,29 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "BCE",
       "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
     }
+  },
+  {
+    "id": "ecb-christmas-20261225",
+    "date": "2026-12-25",
+    "at": null,
+    "title": "Natal: feriado no BCE e fechamento do sistema TARGET",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/ecb/contacts/working-hours/html/index.en.html"
+    }
+  },
+  {
+    "id": "nyse-christmas-20261225",
+    "date": "2026-12-25",
+    "at": null,
+    "title": "Natal: Bolsa de Nova York sem pregão de ações",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "NYSE",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    }
   }
 ];
