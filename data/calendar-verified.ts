@@ -2688,5 +2688,17 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "NYSE",
       "url": "https://www.nyse.com/trade/hours-calendars"
     }
+  },
+  {
+    "id": "ecb-christmas-holiday-20261226",
+    "date": "2026-12-26",
+    "at": null,
+    "title": "Segundo dia do feriado de Natal no BCE: sistema TARGET fechado",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/ecb/contacts/working-hours/html/index.en.html"
+    }
   }
 ];
