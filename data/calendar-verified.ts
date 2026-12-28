@@ -2700,5 +2700,65 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Banco Central Europeu",
       "url": "https://www.ecb.europa.eu/ecb/contacts/working-hours/html/index.en.html"
     }
+  },
+  {
+    "id": "us-advance-20261228",
+    "date": "2026-12-28",
+    "at": "2026-12-28T13:30:00Z",
+    "title": "Prévia do comércio de bens e dos estoques no atacado e no varejo dos EUA — novembro",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "U.S. Census Bureau",
+      "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+    }
+  },
+  {
+    "id": "tx-tmos-20261228",
+    "date": "2026-12-28",
+    "at": "2026-12-28T15:30:00Z",
+    "title": "Atividade industrial no Texas — pesquisa de dezembro do Fed de Dallas",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Fed de Dallas",
+      "url": "https://www.dallasfed.org/research/surveys/tmos/"
+    }
+  },
+  {
+    "id": "fed-h10-20261228",
+    "date": "2026-12-28",
+    "at": "2026-12-28T21:15:00Z",
+    "title": "Taxas de câmbio do dólar — relatório semanal do Fed (H.10)",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
+  },
+  {
+    "id": "fed-h8-20261228",
+    "date": "2026-12-28",
+    "at": "2026-12-28T21:15:00Z",
+    "title": "Ativos e passivos dos bancos comerciais dos EUA (H.8)",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
+  },
+  {
+    "id": "fed-h41-20261228",
+    "date": "2026-12-28",
+    "at": "2026-12-28T21:30:00Z",
+    "title": "Balanço do Federal Reserve e reservas bancárias (H.4.1)",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
   }
 ];
