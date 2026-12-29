@@ -2760,5 +2760,89 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     }
+  },
+  {
+    "id": "ine-iprix-iprim-20261229",
+    "date": "2026-12-29",
+    "at": "2026-12-29T08:00:00Z",
+    "title": "Preços de exportação e importação de produtos industriais da Espanha — novembro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "INE da Espanha",
+      "url": "https://www.ine.es/dynt3/Calendario/calenHTML.htm"
+    }
+  },
+  {
+    "id": "at-services-ppi-20261229",
+    "date": "2026-12-29",
+    "at": "2026-12-29T08:00:00Z",
+    "title": "Preços ao produtor de serviços na Áustria — 3º trimestre",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Statistics Austria",
+      "url": "https://www.statistik.at/en/media/weekly-preview"
+    }
+  },
+  {
+    "id": "fhfa-hpi-20261229",
+    "date": "2026-12-29",
+    "at": "2026-12-29T14:00:00Z",
+    "title": "Índice de preços de imóveis dos EUA (FHFA) — outubro",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "FHFA",
+      "url": "https://www.fhfa.gov/document/d/hpi/fhfa-house-price-index-report-2026q3#page=28"
+    }
+  },
+  {
+    "id": "sp-case-shiller-20261229",
+    "date": "2026-12-29",
+    "at": "2026-12-29T14:00:00Z",
+    "title": "Preços de imóveis nos EUA — índices S&P Cotality Case-Shiller",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Federal Reserve de St. Louis (FRED)",
+      "url": "https://fred.stlouisfed.org/releases/calendar?rid=199&vs=2026-12-29&ve=2026-12-29"
+    }
+  },
+  {
+    "id": "ecb-app-pepp-20261229",
+    "date": "2026-12-29",
+    "at": "2026-12-29T14:00:00Z",
+    "title": "Atualização semanal dos programas de compra de ativos do BCE (APP e PEPP)",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "ecb-balance-20261229",
+    "date": "2026-12-29",
+    "at": "2026-12-29T14:00:00Z",
+    "title": "Balanço consolidado semanal do Eurosistema",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "dallas-services-retail-20261229",
+    "date": "2026-12-29",
+    "at": "2026-12-29T15:30:00Z",
+    "title": "Pesquisa do Fed de Dallas sobre serviços e varejo no Texas — dezembro",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve de Dallas",
+      "url": "https://www.dallasfed.org/research/surveys/tssos"
+    }
   }
 ];
