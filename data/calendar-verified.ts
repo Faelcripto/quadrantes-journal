@@ -2844,5 +2844,137 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Federal Reserve de Dallas",
       "url": "https://www.dallasfed.org/research/surveys/tssos"
     }
+  },
+  {
+    "id": "es-ipc-20261230",
+    "date": "2026-12-30",
+    "at": "2026-12-30T08:00:00Z",
+    "title": "Prévia da inflação na Espanha (IPC e índice harmonizado) — dezembro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "INE da Espanha",
+      "url": "https://www.ine.es/dynt3/Calendario/calenHTML.htm"
+    }
+  },
+  {
+    "id": "es-varejo-20261230",
+    "date": "2026-12-30",
+    "at": "2026-12-30T08:00:00Z",
+    "title": "Vendas no varejo da Espanha — novembro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "INE da Espanha",
+      "url": "https://www.ine.es/dynt3/Calendario/calenHTML.htm"
+    }
+  },
+  {
+    "id": "es-contas-20261230",
+    "date": "2026-12-30",
+    "at": "2026-12-30T08:00:00Z",
+    "title": "Contas não financeiras dos setores institucionais da Espanha — 3º trimestre",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "INE da Espanha",
+      "url": "https://www.ine.es/dynt3/Calendario/calenHTML.htm"
+    }
+  },
+  {
+    "id": "at-ppi-20261230",
+    "date": "2026-12-30",
+    "at": "2026-12-30T08:00:00Z",
+    "title": "Preços ao produtor industrial na Áustria — novembro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Statistics Austria",
+      "url": "https://www.statistik.at/en/media/weekly-preview"
+    }
+  },
+  {
+    "id": "at-divida-20261230",
+    "date": "2026-12-30",
+    "at": "2026-12-30T08:00:00Z",
+    "title": "Dívida pública da Áustria — 3º trimestre",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Statistics Austria",
+      "url": "https://www.statistik.at/en/media/weekly-preview"
+    }
+  },
+  {
+    "id": "at-atividade-20261230",
+    "date": "2026-12-30",
+    "at": "2026-12-30T08:00:00Z",
+    "title": "Indicadores de atividade da indústria e da construção na Áustria — setembro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Statistics Austria",
+      "url": "https://www.statistik.at/en/media/weekly-preview"
+    }
+  },
+  {
+    "id": "ecb-moeda-20261230",
+    "date": "2026-12-30",
+    "at": "2026-12-30T09:00:00Z",
+    "title": "Agregados monetários e crédito na zona do euro",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "ecb-balancos-20261230",
+    "date": "2026-12-30",
+    "at": "2026-12-30T09:00:00Z",
+    "title": "Balanços por país das instituições financeiras monetárias da zona do euro, excluído o Eurosistema",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    }
+  },
+  {
+    "id": "mni-pmi-20261230",
+    "date": "2026-12-30",
+    "at": "2026-12-30T14:45:00Z",
+    "title": "Índice de atividade empresarial de Chicago (PMI) — dezembro",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "MNI Indicators",
+      "url": "https://www.mnimarkets.com/chicago-business-barometer-aka-chicago-pmi-publication-calendar"
+    }
+  },
+  {
+    "id": "eia-petroleo-20261230",
+    "date": "2026-12-30",
+    "at": "2026-12-30T15:30:00Z",
+    "title": "Estoques de petróleo dos EUA — relatório semanal da EIA",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "EIA",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+    }
+  },
+  {
+    "id": "fed-ata-20261230",
+    "date": "2026-12-30",
+    "at": "2026-12-30T19:00:00Z",
+    "title": "Ata da reunião de política monetária do Fed (FOMC) de 8 e 9 de dezembro",
+    "currency": "USD",
+    "impact": "Alto",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
   }
 ];
