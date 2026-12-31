@@ -2976,5 +2976,89 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     }
+  },
+  {
+    "id": "fi-combustiveis-20261231",
+    "date": "2026-12-31",
+    "at": "2026-12-31T06:00:00Z",
+    "title": "Preços médios dos combustíveis líquidos na Finlândia — dezembro e balanço anual",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "Statistics Finland",
+      "url": "https://stat.fi/en/all-statistics/future-releases?topic=ene"
+    }
+  },
+  {
+    "id": "gr-varejo-20261231",
+    "date": "2026-12-31",
+    "at": "2026-12-31T10:00:00Z",
+    "title": "Vendas no varejo da Grécia — outubro",
+    "currency": "EUR",
+    "impact": "Baixo",
+    "source": {
+      "label": "ELSTAT",
+      "url": "https://www.statistics.gr/documents/20181/16784295/CALENDAR_2026_ENG.pdf/a575145b-6a6b-403e-2a00-579ab0e568bd#page=14"
+    }
+  },
+  {
+    "id": "ny-claims-20261231",
+    "date": "2026-12-31",
+    "at": "2026-12-31T13:30:00Z",
+    "title": "Pedidos iniciais de seguro-desemprego nos EUA",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "Federal Reserve de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "eia-gas-20261231",
+    "date": "2026-12-31",
+    "at": "2026-12-31T15:30:00Z",
+    "title": "Estoques semanais de gás natural nos EUA",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "EIA",
+      "url": "https://ir.eia.gov/ngs/schedule.html"
+    }
+  },
+  {
+    "id": "ny-wei-20261231",
+    "date": "2026-12-31",
+    "at": "2026-12-31T16:30:00Z",
+    "title": "Índice semanal de atividade econômica dos EUA (WEI)",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "ny-nowcast-20261231",
+    "date": "2026-12-31",
+    "at": "2026-12-31T17:45:00Z",
+    "title": "Estimativa de crescimento do PIB dos EUA pelo Fed de Nova York (Nowcast)",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve de Nova York",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  },
+  {
+    "id": "fed-h41-20261231",
+    "date": "2026-12-31",
+    "at": "2026-12-31T21:30:00Z",
+    "title": "Balanço do Federal Reserve e reservas bancárias (H.4.1)",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
   }
 ];
