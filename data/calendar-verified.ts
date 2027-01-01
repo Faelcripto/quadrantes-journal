@@ -3060,5 +3060,41 @@ export const verifiedEvents:CalendarEntry[]=[
       "label": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     }
+  },
+  {
+    "id": "ecb-new-year-20270101",
+    "date": "2027-01-01",
+    "at": null,
+    "title": "Ano-Novo (dia inteiro): BCE e sistema de pagamentos TARGET fechados",
+    "currency": "EUR",
+    "impact": "Moderado",
+    "source": {
+      "label": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/ecb/contacts/working-hours/html/index.en.html"
+    }
+  },
+  {
+    "id": "nyse-new-year-20270101",
+    "date": "2027-01-01",
+    "at": null,
+    "title": "Ano-Novo (dia inteiro): Bolsa de Nova York sem pregão de ações",
+    "currency": "USD",
+    "impact": "Moderado",
+    "source": {
+      "label": "NYSE",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    }
+  },
+  {
+    "id": "fed-new-year-20270101",
+    "date": "2027-01-01",
+    "at": null,
+    "title": "Ano-Novo: divulgações estatísticas diárias e semanais do Fed adiadas para 4 de janeiro",
+    "currency": "USD",
+    "impact": "Baixo",
+    "source": {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2027-january.htm"
+    }
   }
 ];
